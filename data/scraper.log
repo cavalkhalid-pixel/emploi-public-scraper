@@ -34750,3 +34750,42 @@ Scraper terminé.
 2026-12-02 05:29:13,701 [INFO] Email envoyé à cavalkhalid@gmail.com
 2026-12-02 05:29:13,701 [INFO] 
 Scraper terminé.
+2026-12-04 16:40:29,580 [INFO] ============================================================
+2026-12-04 16:40:29,580 [INFO] DÉMARRAGE DU SCRAPER emploi-public.ma (AR)
+2026-12-04 16:40:29,580 [INFO] Date: 2026-12-04 16:40:29
+2026-12-04 16:40:29,580 [INFO] ============================================================
+2026-12-04 16:40:29,588 [INFO] 
+--- Catégorie: مناصب المسؤولية ---
+2026-12-04 16:40:29,588 [INFO] Page 1/5
+2026-12-04 16:40:29,588 [INFO] Scraping page: https://www.emploi-public.ma/ar/قائمة-مناصب-المسؤولية
+2026-12-04 16:40:59,768 [ERROR] Erreur scraping page https://www.emploi-public.ma/ar/قائمة-مناصب-المسؤولية: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /ar/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%86%D8%A7%D8%B5%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7c14e586c850>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-04 16:40:59,768 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-04 16:40:59,768 [INFO] 
+--- Catégorie: المناصب العليا ---
+2026-12-04 16:40:59,768 [INFO] Page 1/5
+2026-12-04 16:40:59,768 [INFO] Scraping page: https://www.emploi-public.ma/ar/قائمة-المناصب-العليا
+2026-12-04 16:41:29,949 [ERROR] Erreur scraping page https://www.emploi-public.ma/ar/قائمة-المناصب-العليا: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /ar/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B5%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7c14e586ead0>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-04 16:41:29,949 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-04 16:41:29,949 [INFO] 
+--- Catégorie: المباريات ---
+2026-12-04 16:41:29,949 [INFO] Page 1/5
+2026-12-04 16:41:29,949 [INFO] Scraping page: https://www.emploi-public.ma/ar/قائمة-المباريات
+2026-12-04 16:42:00,138 [ERROR] Erreur scraping page https://www.emploi-public.ma/ar/قائمة-المباريات: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /ar/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7c14e587c650>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-04 16:42:00,138 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-04 16:42:00,138 [INFO] 
+--- Catégorie: تشغيل الخبراء ---
+2026-12-04 16:42:00,138 [INFO] Page 1/5
+2026-12-04 16:42:00,138 [INFO] Scraping page: https://www.emploi-public.ma/ar/قائمة-تشغيل-الخبراء
+2026-12-04 16:42:30,350 [ERROR] Erreur scraping page https://www.emploi-public.ma/ar/قائمة-تشغيل-الخبراء: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /ar/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%A8%D8%B1%D8%A7%D8%A1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7c14e586f090>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-04 16:42:30,350 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-04 16:42:30,367 [INFO] 
+============================================================
+2026-12-04 16:42:30,367 [INFO] RÉSUMÉ
+2026-12-04 16:42:30,367 [INFO] ============================================================
+2026-12-04 16:42:30,367 [INFO] Annonces traitées: 0
+2026-12-04 16:42:30,367 [INFO] Dates en cours: 0
+2026-12-04 16:42:30,367 [INFO] Dates expirées: 0
+2026-12-04 16:42:30,367 [INFO] Total résultats en base: 2358
+2026-12-04 16:42:31,843 [INFO] Email envoyé à cavalkhalid@gmail.com
+2026-12-04 16:42:31,843 [INFO] 
+Scraper terminé.
