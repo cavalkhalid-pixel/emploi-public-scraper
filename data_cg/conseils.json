@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "sources": [
+      "sgg.gov.ma"
+    ],
+    "ordre_du_jour_url": "http://www.sgg.gov.ma/Portals/1/conseil_gouvernement/oj/2026/OJ_CG_17122026.pdf"
+  },
+  {
+    "date": "2026-12-14",
+    "sources": [
+      "sgg.gov.ma"
+    ],
+    "ordre_du_jour_url": "http://www.sgg.gov.ma/Portals/1/conseil_gouvernement/oj/2026/OJ_CG_14122026.pdf"
+  },
+  {
     "date": "2026-12-10",
     "sources": [
       "cg.gov.ma"
