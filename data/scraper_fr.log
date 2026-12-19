@@ -34295,3 +34295,42 @@ Scraper terminé.
 2026-12-16 19:24:30,986 [INFO] Email envoyé à cavalkhalid@gmail.com
 2026-12-16 19:24:30,987 [INFO] 
 Scraper terminé.
+2026-12-19 14:55:02,450 [INFO] ============================================================
+2026-12-19 14:55:02,450 [INFO] DÉMARRAGE DU SCRAPER emploi-public.ma (FR)
+2026-12-19 14:55:02,450 [INFO] Date: 2026-12-19 14:55:02
+2026-12-19 14:55:02,450 [INFO] ============================================================
+2026-12-19 14:55:02,461 [INFO] 
+--- Catégorie: Concours de recrutement ---
+2026-12-19 14:55:02,461 [INFO] Page 1/5
+2026-12-19 14:55:02,461 [INFO] Scraping page: https://www.emploi-public.ma/fr/concours-liste
+2026-12-19 14:55:32,616 [ERROR] Erreur scraping page https://www.emploi-public.ma/fr/concours-liste: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /fr/concours-liste (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7fd8f80d0d50>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-19 14:55:32,616 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-19 14:55:32,616 [INFO] 
+--- Catégorie: Emplois supérieurs ---
+2026-12-19 14:55:32,616 [INFO] Page 1/5
+2026-12-19 14:55:32,616 [INFO] Scraping page: https://www.emploi-public.ma/fr/emploi-sup-liste
+2026-12-19 14:56:02,649 [ERROR] Erreur scraping page https://www.emploi-public.ma/fr/emploi-sup-liste: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /fr/emploi-sup-liste (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7fd8f80d1a90>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-19 14:56:02,649 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-19 14:56:02,649 [INFO] 
+--- Catégorie: Postes de responsabilités ---
+2026-12-19 14:56:02,649 [INFO] Page 1/5
+2026-12-19 14:56:02,649 [INFO] Scraping page: https://www.emploi-public.ma/fr/postes-respo-liste
+2026-12-19 14:56:32,689 [ERROR] Erreur scraping page https://www.emploi-public.ma/fr/postes-respo-liste: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /fr/postes-respo-liste (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7fd8f80d3110>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-19 14:56:32,689 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-19 14:56:32,689 [INFO] 
+--- Catégorie: Recrutement des experts ---
+2026-12-19 14:56:32,689 [INFO] Page 1/5
+2026-12-19 14:56:32,689 [INFO] Scraping page: https://www.emploi-public.ma/fr/experts-liste
+2026-12-19 14:57:02,854 [ERROR] Erreur scraping page https://www.emploi-public.ma/fr/experts-liste: HTTPSConnectionPool(host='www.emploi-public.ma', port=443): Max retries exceeded with url: /fr/experts-liste (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emploi-public.ma', port=443) at 0x7fd8f80e0ad0>, 'Connection to www.emploi-public.ma timed out. (connect timeout=30)'))
+2026-12-19 14:57:02,854 [INFO]   Aucune annonce trouvée, arrêt.
+2026-12-19 14:57:02,876 [INFO] 
+============================================================
+2026-12-19 14:57:02,876 [INFO] RÉSUMÉ
+2026-12-19 14:57:02,876 [INFO] ============================================================
+2026-12-19 14:57:02,876 [INFO] Annonces traitées: 0
+2026-12-19 14:57:02,876 [INFO] Dates en cours: 0
+2026-12-19 14:57:02,876 [INFO] Dates expirées: 0
+2026-12-19 14:57:02,876 [INFO] Total résultats en base: 2446
+2026-12-19 14:57:05,643 [INFO] Email envoyé à cavalkhalid@gmail.com
+2026-12-19 14:57:05,643 [INFO] 
+Scraper terminé.
